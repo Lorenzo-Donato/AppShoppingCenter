@@ -9,3 +9,4 @@ C:\Users\loren\Desktop\csharpProject\AppShoppingCenter\AppShoppingCenter.Models\
 C:\Users\loren\Desktop\csharpProject\AppShoppingCenter\AppShoppingCenter.Models\obj\Debug\net9.0\refint\AppShoppingCenter.Models.dll
 C:\Users\loren\Desktop\csharpProject\AppShoppingCenter\AppShoppingCenter.Models\obj\Debug\net9.0\AppShoppingCenter.Models.pdb
 C:\Users\loren\Desktop\csharpProject\AppShoppingCenter\AppShoppingCenter.Models\obj\Debug\net9.0\ref\AppShoppingCenter.Models.dll
+C:\Users\loren\Desktop\csharpProject\AppShoppingCenter\AppShoppingCenter.Models\obj\Debug\net9.0\AppShoppingCenter.Models.sourcelink.json

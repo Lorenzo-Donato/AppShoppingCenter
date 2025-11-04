@@ -10,7 +10,7 @@
         <vm:ListPageViewModel />
     </ContentPage.BindingContext>
 
-    <VerticalStackLayout Padding="10" Spacing="10">
+    <Grid Padding="20" RowDefinitions="50, *">
 
         <!-- Search Entry -->
         <Entry Placeholder="Search stores..."
@@ -23,7 +23,7 @@
         </Entry>
 
         <!-- Stores Collection -->
-        <CollectionView ItemsSource="{Binding EstablishmentsFiltered}">
+        <CollectionView Grid.Row="1" ItemsSource="{Binding EstablishmentsFiltered}">
             <CollectionView.ItemTemplate>
                 <DataTemplate>
                     <Frame CornerRadius="8" Padding="10" Margin="5" BorderColor="LightGray">
@@ -42,6 +42,6 @@
             </CollectionView.ItemTemplate>
         </CollectionView>
 
-    </VerticalStackLayout>
+    </Grid>
 
 </ContentPage>
