@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="AppShoppingCenter.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:stores="clr-namespace:AppShoppingCenter.Views.Stores"
+    xmlns:restaurants="clr-namespace:AppShoppingCenter.Views.Restaurants"
+    xmlns:cinemas="clr-namespace:AppShoppingCenter.Views.Cinemas"
+    xmlns:tickets="clr-namespace:AppShoppingCenter.Views.Tickets"
+    Shell.FlyoutBehavior="Disabled">
+
+    <TabBar>
+        <ShellContent
+            Title="Lojas"
+            Icon="store.png"
+            ContentTemplate="{DataTemplate stores:ListPage}"
+            Route="stores/list" />
+        <ShellContent
+            Title="Restaurantes"
+            Icon="restaurant.png"
+            ContentTemplate="{DataTemplate restaurants:ListPage}"
+            Route="restaurants/list" />
+        <ShellContent
+            Title="Cinemas"
+            Icon="cinema.png"
+            ContentTemplate="{DataTemplate cinemas:ListPage}"
+            Route="cinemas/list" />
+        <ShellContent
+            Title="Ticket"
+            Icon="ticket.png"
+            ContentTemplate="{DataTemplate tickets:ScanPage}"
+            Route="tickets/list" />
+    </TabBar>
+
+</Shell>

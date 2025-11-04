@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:AppShoppingCenter.ViewModels.Stores"
+             xmlns:behaviors="http://schemas.microsoft.com/dotnet/2022/maui/toolkit"
+             x:Class="AppShoppingCenter.Views.Stores.ListPage"
+             Title="Stores">
+  
+    <ContentPage.BindingContext>
+        <vm:ListPageViewModel />
+    </ContentPage.BindingContext>
+
+    <VerticalStackLayout Padding="10" Spacing="10">
+
+        <!-- Search Entry -->
+        <Entry Placeholder="Search stores..."
+               Text="{Binding TextSearch}">
+            <Entry.Behaviors>
+                <behaviors:EventToCommandBehavior
+                    EventName="TextChanged"
+                    Command="{Binding FilterListCommand}" />
+            </Entry.Behaviors>
+        </Entry>
+
+        <!-- Stores Collection -->
+        <CollectionView ItemsSource="{Binding EstablishmentsFiltered}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame CornerRadius="8" Padding="10" Margin="5" BorderColor="LightGray">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Name}" 
+                                   FontAttributes="Bold" 
+                                   FontSize="16"/>
+                            <Label Text="{Binding Description}" 
+                                   LineBreakMode="TailTruncation" 
+                                   MaxLines="2"
+                                   FontSize="14"/>
+                            <Label Text="{Binding Localization}" FontSize="12" TextColor="Gray"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </VerticalStackLayout>
+
+</ContentPage>
